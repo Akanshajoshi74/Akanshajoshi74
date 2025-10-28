@@ -1,16 +1,36 @@
-## Hi there 👋
+👋 Hi, I'm Akansha Joshi
 
-<!--
-**Akanshajoshi74/Akanshajoshi74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA 2nd Year Student | 💻 Programming Learner | 🌱 Aspiring Developer
 
-Here are some ideas to get you started:
+🔧 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💠 Frontend:
+🌐 HTML
+🎨 CSS
+
+💠 Programming Languages:
+☕ Java
+
+💠 Database:
+🗄️ SQL
+
+💠 Version Control & Tools:
+🔧 Git
+🐙 GitHub
+
+🎯 About Me
+
+✨ I’m currently pursuing Bachelor of Computer Applications (BCA) and learning programming languages to build a strong foundation in software development.
+💡 I enjoy creating simple, creative, and user-friendly web projects while exploring the world of technology.
+🚀 Passionate about learning new tools and improving my coding skills every day.
+📚 Focused on growing as a developer and contributing to meaningful tech projects.
+
+🌐 Connect with Me
+
+📧 Gmail: aj3235400@gmail.com
+
+🔗 LinkedIn: www.linkedin.com/in/akansha-joshi12
+
+💬 Let’s connect and grow together in the tech world!
+
+⭐ "Keep Learning, Keep Building!"
